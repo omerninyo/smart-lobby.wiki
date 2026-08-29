@@ -1,27 +1,38 @@
-# 🏢 Welcome to the Smart Building Digital Signage Wiki
+# 🏢 Welcome to Smart Building Digital Signage Wiki | ברוכים הבאים לוויקי הפרויקט
 
-Welcome to the official documentation and knowledge base for **Smart Building Digital Signage (שילוט דיגיטלי חכם לבניין)**.
-
-This wiki provides comprehensive guides for building committees, property managers, and developers looking to deploy autonomous, interactive digital signage in residential lobbies.
+<p align="center">
+  <b>English Guides</b> | <b>מדריכים בעברית</b>
+</p>
 
 ---
 
-## 📚 Wiki Navigation & Table of Contents
+## 🇮🇱 מדריכים בעברית (Hebrew Guides)
 
-* **[📺 Hardware & Android Kiosk Setup](Hardware-&-Android-Kiosk-Setup)**  
-  Recommended tablets, commercial screens, wall mounts, and Fully Kiosk Browser configuration.
+* **[📺 מדריך חומרה ומסכי Kiosk (אפליקציית Fully Kiosk)](Hardware-&-Android-Kiosk-Setup-HE)**  
+  סוגי טאבלטים מומלצים, התקנה על קיר, והגדרות לאפליקציית Fully Kiosk באנדרואיד.
 
-* **[⚡ Real-Time Firebase Cloud Sync](Real-Time-Firebase-Cloud-Sync)**  
-  How the live cloud synchronization works between iPhone/Android and the lobby display.
+* **[⚡ סנכרון ענן בזמן אמת עם Firebase](Real-Time-Firebase-Cloud-Sync-HE)**  
+  איך עובד סנכרון הענן המהיר בין הנייד של ועד הבית למסך בלובי.
 
-* **[🔐 Admin Panel & Dual-PIN Security](Admin-Panel-&-Dual-PIN-Security)**  
-  Overview of Master Admin vs. Simplified Committee Member roles and tab access.
+* **[🔐 ממשק ניהול ומערכת הרשאות כפולה לוועד](Admin-Panel-&-Dual-PIN-Security-HE)**  
+  מדריך לוח ההודעות, קוד מנהל ראשי מול קוד חבר ועד מופשט.
 
-* **[🕯️ Jewish Calendar & Holiday Themes](Jewish-Calendar-&-Holiday-Themes)**  
-  Hebcal GPS engine, automatic candle lighting calculations, and festive photographic themes.
+* **[🕯️ לוח שנה עברי וזמני שבת וחגים](Jewish-Calendar-&-Holiday-Themes-HE)**  
+  חישוב זמני שבת לפי GPS וערכות נושא אוטומטיות לחגי ישראל.
 
-* **[📻 Radio & Background Audio Suite](Radio-&-Background-Audio-Suite)**  
-  Israeli radio streams (103FM, Galgalatz, GLZ), daily auto-play schedules, and secret mute gestures.
+* **[📻 נגן רדיו ישראלי ומוזיקת רקע](Radio-&-Background-Audio-Suite-HE)**  
+  תחנות רדיו (103FM, גלגלצ), טיימר שידור יומי ומחוות מגע להשתקה.
 
-* **[🌍 Deployment & Customization Guide](Deployment-&-Customization-Guide)**  
-  3-minute fork & deployment guide on GitHub Pages with custom building settings.
+* **[🌍 מדריך הקמת מסך לבניין שלכם ב-3 דקות](Deployment-&-Customization-Guide-HE)**  
+  מדריך צעד-אחר-צעד לשימוש בתבנית הפרויקט והפעלת GitHub Pages.
+
+---
+
+## 🇬🇧 English Documentation
+
+* **[📺 Hardware & Android Kiosk Setup](Hardware-&-Android-Kiosk-Setup)**
+* **[⚡ Real-Time Firebase Cloud Sync](Real-Time-Firebase-Cloud-Sync)**
+* **[🔐 Admin Panel & Dual-PIN Security](Admin-Panel-&-Dual-PIN-Security)**
+* **[🕯️ Jewish Calendar & Holiday Themes](Jewish-Calendar-&-Holiday-Themes)**
+* **[📻 Radio & Background Audio Suite](Radio-&-Background-Audio-Suite)**
+* **[🌍 Deployment & Customization Guide](Deployment-&-Customization-Guide)**
