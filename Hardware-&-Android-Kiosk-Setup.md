@@ -22,3 +22,18 @@ We officially recommend **[Fully Kiosk Browser & Launcher](https://www.fully-kio
    * **Auto-Start on Boot:** `ON` (recovers automatically after power outages).
 3. **Audio Settings:**
    * **Autoplay Audio:** `Enabled` (allows background radio streaming without manual touch interaction).
+
+
+## 🏆 Recommended Kiosk Applications for Android
+
+### 🥇 1. [Webview Kiosk](https://webviewkiosk.nktnet.uk) (Top Recommended - 100% Free & Open Source)
+* **Official Website:** [https://webviewkiosk.nktnet.uk](https://webviewkiosk.nktnet.uk)
+* **GitHub Repository:** [nktnet1/webview-kiosk](https://github.com/nktnet1/webview-kiosk)
+* **Google Play:** [Webview Kiosk on Play Store](https://play.google.com/store/apps/details?id=uk.nktnet.webviewkiosk)
+* **Best For:** Older/legacy Android tablets, budget hardware, zero-cost 100% FOSS deployments.
+* **Key Features:** Lock Task Mode (Screen Pinning), biometric/password settings protection, custom JS injection, regex URL filtering, zero ads/watermarks.
+
+---
+
+### 🥈 2. [Fully Kiosk Browser](https://www.fully-kiosk.com/) (Advanced Commercial Option)
+We also recommend **[Fully Kiosk Browser & Launcher](https://www.fully-kiosk.com/)** for installations that require front-camera motion detection.
