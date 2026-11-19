@@ -1,38 +1,27 @@
-# 🏢 Welcome to Smart Building Digital Signage Wiki | ברוכים הבאים לוויקי הפרויקט
+# 🏢 Welcome to the Smart Building Digital Signage Wiki (v2.6.0)
 
-<p align="center">
-  <b>English Guides</b> | <b>מדריכים בעברית</b>
-</p>
+Welcome to the official documentation and knowledge base for **Smart Building Digital Signage (שילוט דיגיטלי חכם לבניין)**.
 
----
-
-## 🇮🇱 מדריכים בעברית (Hebrew Guides)
-
-* **[📺 מדריך חומרה ומסכי Kiosk (אפליקציית Fully Kiosk)](Hardware-&-Android-Kiosk-Setup-HE)**  
-  סוגי טאבלטים מומלצים, התקנה על קיר, והגדרות לאפליקציית Fully Kiosk באנדרואיד.
-
-* **[⚡ סנכרון ענן בזמן אמת עם Firebase](Real-Time-Firebase-Cloud-Sync-HE)**  
-  איך עובד סנכרון הענן המהיר בין הנייד של ועד הבית למסך בלובי.
-
-* **[🔐 ממשק ניהול ומערכת הרשאות כפולה לוועד](Admin-Panel-&-Dual-PIN-Security-HE)**  
-  מדריך לוח ההודעות, קוד מנהל ראשי מול קוד חבר ועד מופשט.
-
-* **[🕯️ לוח שנה עברי וזמני שבת וחגים](Jewish-Calendar-&-Holiday-Themes-HE)**  
-  חישוב זמני שבת לפי GPS וערכות נושא אוטומטיות לחגי ישראל.
-
-* **[📻 נגן רדיו ישראלי ומוזיקת רקע](Radio-&-Background-Audio-Suite-HE)**  
-  תחנות רדיו (103FM, גלגלצ), טיימר שידור יומי ומחוות מגע להשתקה.
-
-* **[🌍 מדריך הקמת מסך לבניין שלכם ב-3 דקות](Deployment-&-Customization-Guide-HE)**  
-  מדריך צעד-אחר-צעד לשימוש בתבנית הפרויקט והפעלת GitHub Pages.
+This wiki provides comprehensive guides for building committees, property managers, and developers deploying autonomous, interactive digital signage in residential lobbies.
 
 ---
 
-## 🇬🇧 English Documentation
+## 📚 Wiki Navigation & Table of Contents
 
-* **[📺 Hardware & Android Kiosk Setup](Hardware-&-Android-Kiosk-Setup)**
-* **[⚡ Real-Time Firebase Cloud Sync](Real-Time-Firebase-Cloud-Sync)**
-* **[🔐 Admin Panel & Dual-PIN Security](Admin-Panel-&-Dual-PIN-Security)**
-* **[🕯️ Jewish Calendar & Holiday Themes](Jewish-Calendar-&-Holiday-Themes)**
-* **[📻 Radio & Background Audio Suite](Radio-&-Background-Audio-Suite)**
-* **[🌍 Deployment & Customization Guide](Deployment-&-Customization-Guide)**
+* **[📺 Hardware & Android Kiosk Setup](Hardware-&-Android-Kiosk-Setup.md)**  
+  Recommended tablets, commercial screens, `Lite Mode` for legacy Android 7+ hardware (`rk3368`), resolution scaling (`1080p`/`720p`), and Webview Kiosk / Fully Kiosk Browser configuration.
+
+* **[⚡ Real-Time Firebase Cloud Sync & Blackbox Telemetry](Real-Time-Firebase-Cloud-Sync.md)**  
+  How live cloud synchronization works across `settings`, `notices`, `device_health`, and the `device_logs` Blackbox Flight Recorder, including Wi-Fi reconnect recovery and automatic Base64 image pruning.
+
+* **[🔐 Admin Panel, Smart AI Composer & Emergency Mode](Admin-Panel-&-Dual-PIN-Security.md)**  
+  Overview of Master Admin vs. Committee Editor roles, Scheduled & Recurring Notices, the Smart Committee Notice Assistant (`✨ שפר ונסח אוטומטית`), and the Full-Screen Emergency Alert & Automatic Pikud HaOref system.
+
+* **[🕯️ Live Jewish Calendar, Weather/Marine & Smart Slides](Jewish-Calendar-&-Holiday-Themes.md)**  
+  Live Hebrew date header, Hebcal GPS engine, Hanukkah/Omer/Rosh Chodesh badges, Open-Meteo Air Quality & Marine integration, Transit & Commute slide (`transit_commute`), Daily Interest & Trivia slide (`daily_interest`), and Smart Mix Anti-Clickbait News (`smart_mix`).
+
+* **[📻 Radio & Background Audio Suite](Radio-&-Background-Audio-Suite.md)**  
+  Israeli radio streams (103FM, Galgalatz, GLZ, Kan 88), daily auto-play schedules, 30-second stream stall recovery, and secret mute gestures.
+
+* **[🌍 Deployment & Customization Guide](Deployment-&-Customization-Guide.md)**  
+  3-minute fork & deployment guide on GitHub Pages with custom building settings.
